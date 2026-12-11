@@ -700,6 +700,38 @@
 
 </div>
 
+<div class="phase">
+  <div class="phase-title"><span class="num">//</span>Conclusión y Lecciones Aprendidas</div>
+
+  <div class="phase-body">
+    <p>
+      <span class="highlight">Pequeñas Mentirosas</span> es una máquina que, pese a su dificultad
+      aparentemente baja, reúne una cadena de ataque completa y muy didáctica: desde la
+      enumeración web hasta la escalada final a <span class="highlight-fuchsia">root</span>,
+      pasando por movimiento lateral entre dos usuarios.
+    </p>
+
+    <p>
+      No hay una sola vulnerabilidad crítica aislada, sino una acumulación de malas prácticas
+      que, combinadas, abren la puerta por completo. La lección principal no es técnica, sino
+      de <span class="highlight">higiene de seguridad</span>: cada fallo por separado es menor
+      y muy común en entornos reales — es la suma de varios lo que compromete el sistema entero.
+    </p>
+
+    <div class="intro-box">
+      <p><strong>Recomendaciones de bastionado</strong> para esta cadena de ataque:</p>
+      <p>→ Política de contraseñas robustas y gestor corporativo.</p>
+      <p>→ <span class="highlight-fuchsia">fail2ban</span> o similar en el servicio SSH expuesto.</p>
+      <p>→ Hashing con salt (bcrypt, argon2) en lugar de MD5 sin sal.</p>
+      <p>→ Mínimo privilegio en las reglas de <code>sudo</code>, auditado contra GTFOBins.</p>
+      <p>→ Permisos de lectura restringidos sobre archivos sensibles.</p>
+    </div>
+
+    <p style="text-align:center; margin-top: 30px;">
+      <em>0xBlackCanary — "El canario no canta, detecta." 🦜</em>
+    </p>
+  </div>
+</div>
 <footer>
   <p>[ DOCKERLABS // PEQUEÑAS MENTIROSAS // CTF WRITEUP ]</p>
   <p style="margin-top:8px; color:#003322;">PENTEST EDUCATIONAL CONTENT · 2025</p>
